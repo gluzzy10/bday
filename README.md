@@ -827,10 +827,10 @@
         <article class="card card-quote reveal">
           <div class="card-meta">Главное качество</div>
           <blockquote>
-            Ты умеешь превращать обычный день в
-            <em>маленькое счастье.</em>
+            Рядом с тобой даже самые обычные моменты становятся
+            <em>особенными.</em>
           </blockquote>
-          <div class="card-meta">и делать это с лёгкостью</div>
+          <div class="card-meta">и делаем это с лёгкостью</div>
         </article>
 
         <article class="card card-days reveal">
@@ -987,7 +987,7 @@
 
     document.querySelectorAll(".magnetic").forEach((button) => {
       button.addEventListener("mousemove", (event) => {
-        const rect = button.getBoundingRect();
+        const rect = button.getBoundingClientRect();
         const x = event.clientX - rect.left - rect.width / 2;
         const y = event.clientY - rect.top - rect.height / 2;
         button.style.transform = `translate(${x * .12}px, ${y * .16}px)`;
